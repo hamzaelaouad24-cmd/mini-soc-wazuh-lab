@@ -9,6 +9,7 @@
   <img src="https://img.shields.io/badge/SIEM-d%C3%A9tection-6F42C1" alt="SIEM">
   <img src="https://img.shields.io/badge/XDR-Active%20Response-8A2BE2" alt="XDR">
   <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-T1110-C0392B" alt="MITRE">
+  <img src="https://img.shields.io/badge/License-MIT-yellow" alt="License MIT">
 </p>
 
 # Mini SOC avec Wazuh
