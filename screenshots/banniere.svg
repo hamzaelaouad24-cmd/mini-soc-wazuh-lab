@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0b2447"/><stop offset="1" stop-color="#1f5fa8"/></linearGradient></defs>
+<rect width="1200" height="200" fill="url(#g)"/>
+<g fill="#fff" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+<text x="600" y="95" font-size="52" font-weight="700">Mini SOC avec Wazuh</text>
+<text x="600" y="145" font-size="22">Détection · Réponse automatique · Linux et Windows</text></g>
+</svg>
