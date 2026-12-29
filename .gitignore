@@ -1,0 +1,14 @@
+wazuh-install-files.tar
+*passwords*.txt
+client.keys
+*.pem
+*.key
+*.log
+alerts.json
+*.iso
+*.ova
+*.vdi
+*.vmdk
+Thumbs.db
+.DS_Store
+*.zip
